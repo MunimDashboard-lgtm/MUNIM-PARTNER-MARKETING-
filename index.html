@@ -394,6 +394,5 @@ function actH(){var f=S.af,d=S.act,u=function(k){var o=[];d.forEach(function(r){
  sel=function(k,lab,ops){return'<select data-af="'+k+'" style="width:auto;min-width:140px"><option value="">'+lab+'</option>'+ops.map(function(x){return'<option'+(f[k]==x?" selected":"")+'>'+esc(x)+'</option>'}).join("")+'</select>'};
  return'<div class="card" style="margin-top:16px"><h3>Partner activity</h3><div class="chips" style="align-items:center">'+sel("p","All partners",PARTNERS.map(function(p){return p.c}))+sel("n","All creatives",u("n"))+sel("a","All actions",u("a"))+((f.p||f.n||f.a)?'<button class="chip" data-act="afc">Clear filters</button>':'')+'</div><div class="chips"><span class="tag">Downloads '+c("Downloaded")+'</span><span class="tag">Emails '+c("Emailed")+'</span><span class="tag">Showing '+Math.min(rows.length,15)+' of '+rows.length+'</span></div><div style="overflow-x:auto"><table><tr><th>Partner</th><th>Creative</th><th>Action</th><th>When</th></tr>'+(rows.length?rows.slice(0,15).map(function(r){return'<tr><td>'+esc(r.p)+'</td><td>'+esc(r.n)+'</td><td>'+esc(r.a)+'</td><td>'+r.w+'</td></tr>'}).join(""):'<tr><td colspan="4" class="note">No activity matches these filters.</td></tr>')+'</table></div></div>'}
 render();
-</script>
-</body>
-</html>
+var TOP=60,TODAY="2026-12-05";
+c=function 
